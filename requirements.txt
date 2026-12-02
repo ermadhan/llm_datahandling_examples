@@ -22,3 +22,4 @@ pikepdf
 pypdf
 pypandoc-binary
 pi_heif
+langchain-classic
